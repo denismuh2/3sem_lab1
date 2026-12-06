@@ -1,0 +1,7 @@
+T tr 1 2 3 4 5 7 # # # 9
+M testarr 456 555 666
+F testf 123 789
+L testl 123 789
+S tests
+Q testq
+T testt 1 2 3 4 5 # 7
